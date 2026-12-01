@@ -1,18 +1,18 @@
 --- Motor utilizado: SQL Server
 --------------------------------------------------------------------------------------------------------------------
---- 1. CREACION DE BASE DE DATOS
+-- 1. CREACION DE BASE DE DATOS
 --------------------------------------------------------------------------------------------------------------------
 CREATE DATABASE Ventas_Tech_DB;
 USE Ventas_Tech_DB;
 ---------------------------------------------------------------------------------------------------------------------
---- 2. DROP TABLE (Eliminación previa si existe)
+-- 2. DROP TABLE (Eliminación previa si existe)
 --------------------------------------------------------------------------------------------------------------------
 DROP TABLE IF EXISTS ventas;
 DROP TABLE IF EXISTS productos;
 DROP TABLE IF EXISTS clientes;
 DROP TABLE IF EXISTS categorias;
 -------------------------------------------------------------------------------------------------------------------
---- 3. CREATE TABLE (Estructura DDL)
+-- 3. CREATE TABLE (Estructura DDL)
 -------------------------------------------------------------------------------------------------------------------
 CREATE TABLE categorias (
 id_categoria INT PRIMARY KEY,
@@ -46,7 +46,7 @@ FOREIGN KEY (id_cliente) REFERENCES clientes (id_cliente),
 FOREIGN KEY (id_producto) REFERENCES productos (id_producto)
 );
 --------------------------------------------------------------------------------------------------------------------
---- 4. INSERT INTO (Carga de datos DDL)
+-- 4. INSERT INTO (Carga de datos DDL)
 -------------------------------------------------------------------------------------------------------------------
 INSERT INTO categorias VALUES (1, 'Computación', 'Laptops, PCs y monitores');
 INSERT INTO categorias VALUES (2, 'Accesorios', 'Periféricos y complementos');
@@ -74,7 +74,7 @@ INSERT INTO ventas VALUES (8, 3, 2, 8, 28.00, '2024-03-13');
 INSERT INTO ventas VALUES (9, 4, 4, 1, 120.00, '2024-03-14');
 INSERT INTO ventas VALUES (10, 5, 3, 2, 450.00, '2024-03-15');
 -------------------------------------------------------------------------------------------------------------------
---- 5. VALIDACIÓN (Consultas de verificación)
+-- 5. VALIDACIÓN (Consultas de verificación)
 -------------------------------------------------------------------------------------------------------------------
 SELECT * FROM categorias;
 SELECT * FROM clientes;
